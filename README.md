@@ -2,6 +2,8 @@
 
 A data-driven evaluation of 200,000 marketing campaigns across six channels, five companies, and five U.S. markets. This project analyzes multi-channel marketing effectiveness using statistical testing, machine learning, and visual analytics.
 
+> **The data is synthetic.** These are computer-generated campaigns, not real ones. The project demonstrates an analysis workflow; its results say nothing about real marketing.
+
 ## Key Highlights
 
 - **200,000 campaigns** analyzed across Email, Google Ads, YouTube, Instagram, Facebook, and Website channels
@@ -77,10 +79,12 @@ To reproduce the analysis:
 
 ## Key Findings
 
-- All six channels deliver comparable ROI (~5.0x), indicating a well-diversified marketing portfolio
+- All six channels show the same ROI (about 5.0x), as expected if the data was generated at random
 - ANOVA testing identifies which grouping variables show statistically significant ROI differences
-- The Random Forest model reveals that observable campaign features explain very little ROI variance, suggesting unmeasured factors (creative quality, ad copy) are the true performance drivers
-- Campaign duration has negligible impact on ROI, favoring shorter, more iterative campaign cycles
+- The Random Forest model explained none of the variation in ROI (R² = −0.0009). The data cannot show what does drive ROI
+- Campaign duration shows no relationship with ROI
+
+*Corrected December 2026. The Word report suggests creative quality is the true driver; this data does not support that.*
 
 ## Author
 
